@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chinese-English translation",
+    "description": "Adds a Translate entry to the left sidebar that opens a Chinese-English translation page in the main column. Paste text and the page detects the language and shows the other language beside it; the direction control can also pin Chinese → English or English → Chinese. A single word or short phrase returns two to four numbered main senses, while a sentence gets one natural translation. Press Enter to translate and Shift+Enter for a new line; any pane containing English has a Listen button that reads it aloud with the system speech engine; Clear empties the input and both panes; the newest 200 successful translations are kept in local history. Translation uses the same model as the conversation first (labelled Translated by the model) and falls back to the anonymous Bing route of the DSH translation service (labelled Machine translation), which sends the text to that external endpoint. Automatic translation is off by default and, when enabled, runs about a second after typing stops. History is stored under the DSH home on this machine and survives restarts."
+  }
+}

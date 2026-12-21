@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <!-- Back speech bubble holding the original text -->
+  <path d="M4.5 9.2c0-1.9 1.5-3.4 3.4-3.4h12.6c1.9 0 3.4 1.5 3.4 3.4v6.9c0 1.9-1.5 3.4-3.4 3.4h-3.3l-4 3.4v-3.4H7.9c-1.9 0-3.4-1.5-3.4-3.4z" fill="#cfe3ec"/>
+  <path d="M8.4 9.4h9.7M8.4 12.3h7.1M8.4 15.2h9.7" fill="none" stroke="#4f8199" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Front speech bubble with the translated letter -->
+  <path d="M12.7 18.1c0-1.9 1.5-3.4 3.4-3.4h13.1c1.9 0 3.4 1.5 3.4 3.4v7c0 1.9-1.5 3.4-3.4 3.4h-2.6l-3.9 3.3v-3.3h-6.6c-1.9 0-3.4-1.5-3.4-3.4z" fill="#2f6f8f"/>
+  <path d="M20.3 19.7 22.2 25.9 24.1 19.7M21.1 23.3h2.2" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
