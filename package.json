@@ -1,6 +1,6 @@
 {
   "name": "dsh-translateconveniently",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Chinese-English translation page in the DSH sidebar with side-by-side results, numbered senses for single words, history and read-aloud for English.",
   "type": "module",
   "license": "MIT",
@@ -55,6 +55,6 @@
   },
   "engines": {
     "node": ">=22.13.0",
-    "dsh": "^0.2.3-alpha.2"
+    "dsh": "^0.2.3-alpha.2 || >=0.3.0-rc.5 <0.4.0-0"
   }
 }
