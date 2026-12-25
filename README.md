@@ -23,7 +23,7 @@ dsh plugin --profile <profile> add github:Kathris612/dsh-translateConveniently
 
 In DSH Desktop, open **Plugins → Add plugin** and enter `github:Kathris612/dsh-translateConveniently`.
 
-Requires DSH `^0.2.3-alpha.2` and Node `>=22.13.0`. The plugin is plain JavaScript with no runtime dependencies and no build step.
+Requires DSH `^0.2.3-alpha.2 || >=0.3.0-rc.5 <0.4.0-0` (tested on 0.3.0-rc.5) and Node `>=22.13.0`. The plugin is plain JavaScript with no runtime dependencies and no build step.
 
 ## Usage
 
